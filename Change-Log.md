@@ -1,5 +1,3 @@
-I'd like to put change log here, start from `0.2.5`.
-
 ### 0.2.6
 * Feat: user can open Folder/File in new tabs (just like a normal hyperlink).
 * Feat: [compress singleton folder](../Compress-Singleton-Folder)
