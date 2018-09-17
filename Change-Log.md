@@ -1,3 +1,6 @@
+### 0.3.1
+* Feat: added loading indicator when unfolding enormous directory
+
 ### 0.3.0
 * Feat: non-blocking initial loading process for enormous projects like [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped), which it has over 4000 items under the `/types` dir. Smoother folder expanding feature is on the way!
 * Feat: optimize architecture and better performance
