@@ -1,3 +1,26 @@
+### 0.3.8
+* Fix: hide gitako when not in repo page
+* Fix: update selector for decorating DOM
+
+### 0.3.6
+* Feat: resolve current branch name from DOM
+
+### 0.3.5
+* Feat: minor layout adjustments
+* Feat: show branch name
+* Fix: search result is not unstable anymore
+
+### 0.3.4
+* Feat: handle projects not using 'master' as default branch
+
+### 0.3.3
+* Feat: upload errors thrown in Github helper
+* Feat: show more friendly error message when bad happens
+
+### 0.3.2
+* Feat: load file tree data more aggressively so that in most cases Gitako loads 50% faster!
+* Fix: default branch name was not set right
+
 ### 0.3.1
 * Feat: added loading indicator when unfolding enormous directory
 
