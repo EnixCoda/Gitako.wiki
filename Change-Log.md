@@ -1,3 +1,6 @@
+### 0.3.9
+* Fix: title not updated after PJAX redirect #16
+
 ### 0.3.8
 * Fix: hide gitako when not in repo page
 * Fix: update selector for decorating DOM
