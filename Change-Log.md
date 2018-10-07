@@ -1,5 +1,8 @@
-### 0.3.9
-* Fix: title not updated after PJAX redirect issues/16
+### 0.3.11
+* Fix: Gitako launched accidentally in user settings page
+
+### 0.3.10
+* Fix: title not updated after PJAX redirect (issues #16)
 
 ### 0.3.8
 * Fix: hide gitako when not in repo page
