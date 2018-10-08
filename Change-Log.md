@@ -1,3 +1,7 @@
+### 0.3.12
+* Feat: adapt to new GitHub header style
+* Fix: handle more cases that Gitako showed up unexpectedly
+
 ### 0.3.11
 * Fix: Gitako launched accidentally in user settings page
 
