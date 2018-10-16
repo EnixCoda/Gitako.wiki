@@ -1,3 +1,6 @@
+### 0.3.13
+* Feat: handle git submodules
+
 ### 0.3.12
 * Feat: adapt to new GitHub header style
 * Fix: handle more cases that Gitako showed up unexpectedly
