@@ -1,3 +1,7 @@
+### 0.3.14
+* Feat: easier to close settings panel by clicking on file explorer area
+* Feat: few minor UX improvements
+
 ### 0.3.13
 * Feat: handle git submodules
 
