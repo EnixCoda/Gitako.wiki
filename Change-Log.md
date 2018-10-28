@@ -1,3 +1,9 @@
+### 0.3.16
+* Feat: show more options in settings
+
+### 0.3.15
+* Feat: show help when exceeding GitHub API rate limit
+
 ### 0.3.14
 * Feat: easier to close settings panel by clicking on file explorer area
 * Feat: few minor UX improvements
