@@ -1,3 +1,6 @@
+### 0.3.17
+* Fix: handle the case that git submodule does not exist
+
 ### 0.3.16
 * Feat: show more options in settings
 
