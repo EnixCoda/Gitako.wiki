@@ -1,3 +1,7 @@
+### 0.3.18
+* Fix: redirect to git submodule instead of its parent
+* Fix: never focus search input and file explorer
+
 ### 0.3.17
 * Fix: handle the case that git submodule does not exist
 
