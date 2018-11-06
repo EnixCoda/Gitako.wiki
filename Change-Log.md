@@ -1,3 +1,6 @@
+### 0.3.20
+* Fix: handle commit blob path
+
 ### 0.3.19
 * Feat: more than 10X faster file tree parsing
 * Fix: handle `beforeSlash/afterSlash` branches, e.g. git-flow branches
