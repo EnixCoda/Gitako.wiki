@@ -1,3 +1,7 @@
+### 0.3.19
+* Feat: more than 10X faster file tree parsing
+* Fix: handle `beforeSlash/afterSlash` branches
+
 ### 0.3.18
 * Fix: redirect to git submodule instead of its parent
 * Fix: never focus search input and file explorer
