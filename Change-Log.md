@@ -1,3 +1,6 @@
+### 0.3.21
+* Fix: handle git tag
+
 ### 0.3.20
 * Fix: handle commit blob path
 
