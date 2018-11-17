@@ -1,3 +1,6 @@
+### 0.3.23
+* Fix: handle empty project
+
 ### 0.3.21
 * Fix: handle git tag
 
