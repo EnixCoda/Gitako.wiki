@@ -2,7 +2,7 @@
 * Feat: better file search experience
 
 ### 0.3.24
-~* Feat: better file search experience~
+* ~Feat: better file search experience~
 
 ### 0.3.23
 * Fix: handle empty project
