@@ -1,3 +1,6 @@
+### 0.3.26
+* Fix: resolve SHA properly on non-branch blob pages
+
 ### 0.3.25
 * Feat: better file search experience
 
