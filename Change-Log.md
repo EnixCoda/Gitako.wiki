@@ -1,3 +1,6 @@
+### 0.3.27
+* Fix: restore scroll position properly
+
 ### 0.3.26
 * Fix: resolve SHA properly on non-branch blob pages
 
