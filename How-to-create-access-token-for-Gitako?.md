@@ -1,4 +1,4 @@
-# In what case would you need a access token?
+# In what case would you need an access token?
 If you need Gitako to help you explore private repositories, or get rid of [API rate limiting](https://developer.github.com/v3/#rate-limiting), then an access token is necessary.
 
 # Steps to create
