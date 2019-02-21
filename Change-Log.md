@@ -1,3 +1,8 @@
+### 0.4.0
+* Refactor: Gitako has reborn in TypeScript! It won't eat as many bugs 🐞 as before.
+* Feat: allow clearing shortcut for toggling sidebar
+* Fix: few style issues in settings bar
+
 ### 0.3.27
 * Fix: restore scroll position properly
 
