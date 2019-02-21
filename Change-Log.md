@@ -1,3 +1,8 @@
+### 0.4.4
+* Fix: resolve git modules
+* Fix: show sidebar loading status
+* Fix: minor fixes for bugs caused when refactoring to TypeScript
+
 ### 0.4.1
 * Feat: reveal file/folder from search result in file tree
 
