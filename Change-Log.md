@@ -1,3 +1,6 @@
+### 0.4.6
+* Fix: add call stack to error report content
+
 ### 0.4.4
 * Fix: resolve git modules
 * Fix: show sidebar loading status
