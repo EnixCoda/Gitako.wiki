@@ -1,3 +1,9 @@
+### 0.4.8
+* Feat: decode Chinese path of git submodules
+
+### 0.4.7
+* Feat: handle git submodules named with leading "."
+
 ### 0.4.6
 * Fix: add call stack to error report content
 
