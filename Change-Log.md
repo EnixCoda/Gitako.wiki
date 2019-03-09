@@ -1,3 +1,6 @@
+### 0.4.9
+* Feat: optimize build tools and process, trace error with Sentry
+
 ### 0.4.8
 * Feat: decode Chinese path of git submodules
 
