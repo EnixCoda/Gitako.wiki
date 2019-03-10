@@ -1,3 +1,6 @@
+### 0.4.10
+* Fix: reveal node from search result in file explorer properly
+
 ### 0.4.9
 * Feat: optimize build tools and process, trace error with Sentry
 
