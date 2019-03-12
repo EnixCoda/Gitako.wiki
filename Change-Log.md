@@ -1,3 +1,6 @@
+### 0.4.11
+* Fix: update rule of querying branch name
+
 ### 0.4.10
 * Fix: reveal node from search result in file explorer properly
 
