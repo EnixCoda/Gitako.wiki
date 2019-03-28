@@ -1,3 +1,7 @@
+### 0.4.13
+* Fix: adapt to new GitHub layout
+* Fix: handle invalid regex search key
+
 ### 0.4.11
 * Fix: update rule of querying branch name
 
