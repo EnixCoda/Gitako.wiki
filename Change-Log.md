@@ -1,3 +1,9 @@
+### 0.4.15
+* Stability: add error analytics for DOM manipulations
+
+### 0.4.14
+* Fix: adapt to new GitHub layout
+
 ### 0.4.13
 * Fix: adapt to new GitHub layout
 * Fix: handle invalid regex search key
