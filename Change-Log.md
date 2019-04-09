@@ -1,3 +1,6 @@
+### 0.4.16
+* Fix: update branch resolving logic
+
 ### 0.4.15
 * Stability: add error analytics for DOM manipulations
 
