@@ -1,3 +1,6 @@
+### 0.4.17
+* Chore: remove unnecessary `tabs` permission
+
 ### 0.4.16
 * Fix: update branch resolving logic
 
