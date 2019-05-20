@@ -1,4 +1,4 @@
-### 0.4.18
+### 0.4.19
 * Internal: upgrade dependency to decrease file size (10kb after zip)
 
 ### 0.4.17
