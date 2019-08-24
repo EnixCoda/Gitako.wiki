@@ -1,11 +1,28 @@
 # In what case would you need an access token?
-If you need Gitako to help you explore private repositories, or get rid of [API rate limiting](https://developer.github.com/v3/#rate-limiting), then an access token is necessary.
+
+![](https://user-images.githubusercontent.com/7480839/63638623-504f3e80-c6bd-11e9-9988-30bbb2c282e6.png)
+
+When you see warnings like above, you might need Gitako to help you explore private repositories, or get rid of [API rate limiting](https://developer.github.com/v3/#rate-limiting). An access token is essential.
 
 # Steps to create
-1. head to https://github.com/settings/tokens , click `Generate new token`
-2. input token name, and click on `repo` checkbox:
+There are 2 ways to create token for Gitako
+1. OAuth - much easier to proceed. Strongly recommended!
+2. manually - fallback method, in rare cases OAuth doesn't work
+
+## OAuth
+1. Click on `Create with OAuth`, You'll be redirected to GitHub OAuth page for Gitako.
+
+    ![](https://user-images.githubusercontent.com/7480839/63638796-3dd60480-c6bf-11e9-932c-810fe82b0f30.png)
+
+2. Click on `Request` or `Grant` for the organizations you'd like Gitako to access, then confirm with `Authorize GitakoExtension`.
+3. You'll be redirect back and see file tree working properly.
+4. If above steps do not work, or you had trouble in requesting access to some organizations, please try the manual way below.
+
+## Manually
+1. Head to https://github.com/settings/tokens , click `Generate new token`
+2. Input the token name (any random string is ok), and click on `repo` checkbox:
     > ![](https://user-images.githubusercontent.com/7480839/47603025-db699480-da18-11e8-8ade-87dd7a5b7a22.png)
-3. You'll see your access token after clicking `Generate token` at bottom. Copy it immediately (otherwise you won't be able to see the token anymore) and paste into Gitako settings, save and refresh page.
+3. You'll see your access token after clicking `Generate token` at bottom. Copy it immediately (otherwise you won't be able to see it anymore), paste into Gitako settings, save and reload page.
 
 # Security
 Gitako stores your token locally at [Chrome local storage](https://developer.chrome.com/apps/storage) (not HTML5 LocalStorage API), thus your token will not be exposed to any other extensions or website scripts except Gitako itself. Also, Gitako will NOT upload your token to anywhere, it will only be used when accessing GitHub API.
