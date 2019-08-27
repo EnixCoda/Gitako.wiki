@@ -1,3 +1,22 @@
+### 0.5.5
+* Feature: create token with OAuth
+
+### 0.5.4
+* Fix: fallback for ResizeObserver
+
+### 0.5.3
+* Fix: settings bar was not visible
+
+### 0.5.2
+* Fix: remove size observer warnings
+
+### 0.5.1
+* Fix: handle layout in narrow window
+
+### 0.5.0
+* Feature: new resize logic
+* Feature: optimize file list for gigantic repo
+
 ### 0.4.19
 * Internal: upgrade dependency to decrease file size (10kb after zip)
 
