@@ -1,3 +1,21 @@
+### 0.5.13
+* Fix: resolve GitHub dependency warning
+
+### 0.5.12
+* Fix: issue #36
+
+### 0.5.10
+* Fix: handle keyboard event which has no key data
+
+### 0.5.9
+* Feature: Intelligent toggle
+
+### 0.5.8
+* Fix: save token properly
+
+### 0.5.6
+* Refactor
+
 ### 0.5.5
 * Feature: create token with OAuth
 
