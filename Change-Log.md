@@ -1,3 +1,6 @@
+### 0.5.14
+* Dep: use official primer icons
+
 ### 0.5.13
 * Fix: resolve GitHub dependency warning
 
