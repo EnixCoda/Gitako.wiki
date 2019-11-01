@@ -1,3 +1,6 @@
+### 0.5.15
+* Fix: folder icons in file explorer did not rotate on folder expansion
+
 ### 0.5.14
 * Dep: use official primer icons
 
