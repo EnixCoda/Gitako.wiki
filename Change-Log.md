@@ -1,3 +1,6 @@
+### 0.6.1
+* Fix: OAuth in FireFox
+
 ### 0.6.0
 * Feat: supports Firefox! [try out](https://addons.mozilla.org/en-US/firefox/addon/gitako-github-file-tree/)
 
