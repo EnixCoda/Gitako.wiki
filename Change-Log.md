@@ -1,3 +1,6 @@
+### 0.6.0
+* Feat: supports Firefox! [try out](https://addons.mozilla.org/en-US/firefox/addon/gitako-github-file-tree/)
+
 ### 0.5.15
 * Fix: folder icons in file explorer did not rotate on folder expansion
 
