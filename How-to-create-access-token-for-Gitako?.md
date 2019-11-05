@@ -2,12 +2,12 @@
 
 ![](https://user-images.githubusercontent.com/7480839/63638623-504f3e80-c6bd-11e9-9988-30bbb2c282e6.png)
 
-When you see warnings like above, you might need Gitako to help you explore private repositories, or get rid of [API rate limiting](https://developer.github.com/v3/#rate-limiting). An access token is essential.
+When you see **Access Denied** warnings like above, you might be exploring private repositories or exceeded [API rate limiting](https://developer.github.com/v3/#rate-limiting). Set up an access token is necessary.
 
 # Steps to create
 There are 2 ways to get token for Gitako
 1. [OAuth](#OAuth) - much easier to proceed. Strongly recommended!
-2. [manually](#Manually) - fallback method, in case that OAuth doesn't work, or you want to skip requesting access for repos under other organizations.
+2. [manually](#Manually) - fallback method, in case that OAuth doesn't work or you do NOT want to request permits for repos under organizations.
 
 ## OAuth
 1. Click on `Create with OAuth`, You'll be redirected to GitHub OAuth page for Gitako.
