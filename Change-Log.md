@@ -1,3 +1,6 @@
+### 0.6.2
+* Fix: search keyword was case-sensitive
+
 ### 0.6.1
 * Fix: OAuth in FireFox
 
