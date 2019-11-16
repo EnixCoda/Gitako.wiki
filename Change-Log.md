@@ -1,3 +1,6 @@
+### 0.7.0
+* Refactor: made a lot of internal changes, improved stability
+
 ### 0.6.2
 * Fix: search keyword was case-sensitive
 
