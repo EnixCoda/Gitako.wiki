@@ -1,6 +1,9 @@
+### 0.7.6
+* Fix: show top progress bar
+* Fix: content of nav bar did not update after PJAX
+
 ### 0.7.4
 * Fix: keyboard event hijacking blocked editing issues/wiki
-
 
 ### 0.7.3
 * Fix: app crashed
