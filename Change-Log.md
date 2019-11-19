@@ -1,6 +1,7 @@
 ### 0.7.4
 * Fix: keyboard event hijacking blocked editing issues/wiki
 
+
 ### 0.7.3
 * Fix: app crashed
 
