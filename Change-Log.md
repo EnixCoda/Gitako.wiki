@@ -1,7 +1,6 @@
 ### 0.7.3
 * Fix: app crashed
 
-
 ### 0.7.2
 * Fix: resolve server faults
 
