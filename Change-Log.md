@@ -1,3 +1,10 @@
+### 0.7.9
+* Fix: cancel overwriting header styles on init failure
+* Fix: update sidebar visibility on location change did not sync with page content updates
+
+### 0.7.8
+* Fix: stop hijacking page content links with PJAX
+
 ### 0.7.6
 * Fix: show top progress bar
 * Fix: content of nav bar did not update after PJAX
