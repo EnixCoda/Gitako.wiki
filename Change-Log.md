@@ -1,3 +1,6 @@
+### 0.8.0
+* Feature: add lots of icons for file tree
+
 ### 0.7.9
 * Fix: cancel overwriting header styles on init failure
 * Fix: update sidebar visibility on location change did not sync with page content updates
