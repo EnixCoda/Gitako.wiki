@@ -1,3 +1,6 @@
+### 0.8.1
+* Fix: add few missed icons, e.g. `Dockerfile` icon
+
 ### 0.8.0
 * Feature: add lots of icons for file tree
 
