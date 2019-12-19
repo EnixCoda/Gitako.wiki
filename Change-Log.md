@@ -1,3 +1,6 @@
+### 0.8.2
+* Feature: focus on corresponding file tree item when redirect
+
 ### 0.8.1
 * Fix: add few missed icons, e.g. `Dockerfile` icon
 
