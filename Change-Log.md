@@ -1,3 +1,7 @@
+### 0.8.3
+* Fix: prevent crash when extension context invalidates due to update
+* Fix: handle escaped or encoded branch name and repo name
+
 ### 0.8.2
 * Feature: focus on corresponding file tree item when redirect
 
