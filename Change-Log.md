@@ -1,3 +1,10 @@
+### 0.8.4
+* Fix: align submodule item icon with others'
+
+    |before    |after    |
+    |----------|---------|
+    |![before](https://user-images.githubusercontent.com/7480839/71468437-de206f00-2800-11ea-9f1b-3d548296d4f4.png)|![after](https://user-images.githubusercontent.com/7480839/71468503-250e6480-2801-11ea-9f97-7638026a01f1.png)|
+
 ### 0.8.3
 * Fix: prevent crash when extension context invalidates due to update
 * Fix: handle escaped or encoded branch name and repo name
