@@ -1,3 +1,7 @@
+### 0.8.5
+* Fix: add more space between icon and label for Native icon mode
+* Fix: filter common errors on client side
+
 ### 0.8.4
 * Fix: align submodule item icon with others'
 
