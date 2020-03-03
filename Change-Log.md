@@ -1,3 +1,6 @@
+### 0.8.5 - 0.8.9
+* Fix: internal changes
+
 ### 0.8.5
 * Fix: add more space between icon and label for Native icon mode
 * Fix: filter common errors on client side
