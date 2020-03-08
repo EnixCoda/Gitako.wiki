@@ -1,3 +1,6 @@
+### 1.0.1
+* Formal release with new logo
+
 ### 0.8.5 - 0.8.10
 * Fix: internal changes
 
