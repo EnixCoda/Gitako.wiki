@@ -14,9 +14,11 @@ There are 2 ways to get token for Gitako
 
     ![](https://user-images.githubusercontent.com/7480839/63638796-3dd60480-c6bf-11e9-932c-810fe82b0f30.png)
 
-2. Click on `Request` or `Grant` for the organizations you'd like Gitako to access, then confirm with `Authorize GitakoExtension`.
-3. You'll be redirect back and see file tree working properly.
-4. If above steps do not work, or you had trouble in requesting access to some organizations, please try the manual way below.
+2. (Optional) Click on `Request` or `Grant` for the organizations you'd like Gitako to access.
+3. Confirm with `Authorize GitakoExtension`.
+4. You'll be redirect back and see file tree working properly.
+
+If above steps do not work, or you had trouble in requesting access to some organizations, please try to setup manually as described below.
 
 ### Manually
 1. Head to https://github.com/settings/tokens , click `Generate new token`
