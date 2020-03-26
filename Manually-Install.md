@@ -1,4 +1,4 @@
-1. Download zip file from [releases page](https://github.com/EnixCoda/Gitako/releases) and extract it.
+1. Download zip file of latest release from [releases page](https://github.com/EnixCoda/Gitako/releases) and extract it.
    ![download from release page](https://user-images.githubusercontent.com/7480839/77622124-ab5d5280-6f78-11ea-8e2a-ad84d2839ccf.png) 
 1. Go to Chrome extensions page `chrome://extension`, open developer mode and load unpacked.
     ![chrome extensions](https://user-images.githubusercontent.com/7480839/77623062-65a18980-6f7a-11ea-9143-cc9f39243861.png)
