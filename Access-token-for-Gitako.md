@@ -2,7 +2,9 @@
 
 ![](https://user-images.githubusercontent.com/7480839/63638623-504f3e80-c6bd-11e9-9988-30bbb2c282e6.png)
 
-When you see **Access Denied** warnings like above, you might be exploring private repositories or exceeded [API rate limiting](https://developer.github.com/v3/#rate-limiting). Set up an access token is necessary.
+When you see **Access Denied** warnings like above, you should be accessing private repositories or exceeded [API rate limiting](https://developer.github.com/v3/#rate-limiting). Setting up an access token is necessary.
+
+> If you are on other platforms (e.g. gitlab), it could be of similar reasons and the setup steps are also similar. 
 
 ## Steps to create
 There are 2 ways to get token for Gitako
@@ -21,7 +23,7 @@ There are 2 ways to get token for Gitako
 If above steps do not work, or you had trouble in requesting access to some organizations, please try to setup manually as described below.
 
 ### Manually
-1. Head to https://github.com/settings/tokens , click `Generate new token`
+1. To create an access token, first head to https://github.com/settings/tokens , click on `Generate new token`
 2. Input the token name (any random string is ok), and click on `repo` checkbox:
     > ![](https://user-images.githubusercontent.com/7480839/47603025-db699480-da18-11e8-8ade-87dd7a5b7a22.png)
 3. You'll see your access token after clicking `Generate token` at bottom. Copy it immediately (otherwise you won't be able to see it anymore), paste into Gitako settings, save and reload page.
