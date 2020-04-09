@@ -1,3 +1,14 @@
+### 1.2.0
+* Highlight for search results
+* Various optimizations for best user experience
+* Adjust layout - always centralize page content when Gitako is visible
+* Set up server for OAuth
+* Fix: show hint when GitHub API rejects (GitHub API changed)
+* Prevent animation when mount and hide immediately
+
+### 1.1.0
+* Refactor UI with primer UI components
+
 ### 1.0.1
 * Formal release with new logo
 
