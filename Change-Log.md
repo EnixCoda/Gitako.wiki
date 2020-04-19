@@ -1,3 +1,7 @@
+### 1.3.0
+* Feature: Preserve file structures in search results
+* Fix: remove copy snippet buttons when mouse leave snippet area
+
 ### 1.2.0
 * Highlight for search results
 * Various optimizations for best user experience
