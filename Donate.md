@@ -9,4 +9,6 @@ There are multiple approaches to contribute to Gitako, either contribute [issue]
 
 ## BTC
 
-![btc](https://user-images.githubusercontent.com/7480839/80796109-fa7a5100-8bd0-11ea-8f81-db8251609410.png)
+![btc](https://user-images.githubusercontent.com/7480839/80799373-492be900-8bd9-11ea-91ab-5e55a9f20ca9.png)
+
+```13RvAs1g7ovmey7j1D9GVJuUrL5a4muSAH```
