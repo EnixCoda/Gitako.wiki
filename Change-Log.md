@@ -1,3 +1,7 @@
+### 1.3.1
+* Fix: resolve repository default branch
+* Fix: show proper message when fail in connecting to server
+
 ### 1.3.0
 * Feature: Preserve file structures in search results
 * Fix: remove copy snippet buttons when mouse leave snippet area
