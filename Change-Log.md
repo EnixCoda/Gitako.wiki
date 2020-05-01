@@ -1,3 +1,6 @@
+### 1.3.2
+* Fix: deprecate client-side OAuth requests
+
 ### 1.3.1
 * Fix: resolve repository default branch
 * Fix: show proper message when fail in connecting to server
