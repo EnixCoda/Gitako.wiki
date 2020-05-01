@@ -1,3 +1,9 @@
 There are multiple approaches to contribute to Gitako, either contribute [issue](https://github.com/EnixCoda/Gitako/issues)/code directly or buy me a cup of coffee will both be very generous of you!
 
-[![donate](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=enixcoda%40gmail.com&item_name=Support+EnixCoda%27s+OS+projects%21&currency_code=USD&source=url)
+## Paypal
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=enixcoda%40gmail.com&item_name=Support+EnixCoda%27s+OS+projects%21&currency_code=USD&source=url)
+
+## BTC
+
+![btc](https://user-images.githubusercontent.com/7480839/80795890-64dec180-8bd0-11ea-8860-f041e99a5034.png)
