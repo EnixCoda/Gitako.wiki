@@ -1,3 +1,16 @@
+### 2.0.2
+* Fix: adjustments on detailed UX issues
+
+### 2.0.0
+* Feature: support GitHub enterprise
+* Feature: support Gitee
+
+### 1.3.4
+* Fix: separate settings by domain
+
+### 1.3.3
+* Fix: resolve network issues
+
 ### 1.3.2
 * Fix: deprecate client-side OAuth requests
 
