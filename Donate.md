@@ -1,4 +1,4 @@
-There are multiple approaches to contribute to Gitako, either contribute [issue](https://github.com/EnixCoda/Gitako/issues)/code directly or buy me a cup of coffee will both be very generous of you!
+There are many ways to contribute to Gitako, either contribute [issue](https://github.com/EnixCoda/Gitako/issues)/code directly or buy me a cup of coffee.
 
 ## Patreon
 [Gitako on Patreon](https://www.patreon.com/user?u=34630017)
