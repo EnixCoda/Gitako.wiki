@@ -4,7 +4,7 @@ There are many ways to contribute to Gitako, either contribute [issue](https://g
 https://opencollective.com/gitako
 
 ## Patreon
-[Gitako on Patreon](https://www.patreon.com/user?u=34630017)
+https://www.patreon.com/user?u=34630017
 
 ## Paypal
 
