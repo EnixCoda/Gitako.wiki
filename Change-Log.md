@@ -1,3 +1,6 @@
+### 2.0.3
+* Fix: shrink header and navbar of new GitHub UI
+
 ### 2.0.2
 * Fix: adjustments on detailed UX issues
 
