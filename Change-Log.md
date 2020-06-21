@@ -1,3 +1,8 @@
+### 2.1.0
+* Feature: file tree for Pull Requests
+* Feature: adapt new GitHub UI better
+* Fix: scroll to correct position when redirect to file
+
 ### 2.0.3
 * Fix: shrink header and navbar of new GitHub UI
 
