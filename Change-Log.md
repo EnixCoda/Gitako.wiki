@@ -1,3 +1,7 @@
+### 2.1.1:
+* Feature: show pull request title if pull request pages
+* Fix: some links for files in large pull requests are not resolved properly
+
 ### 2.1.0
 * Feature: file tree for Pull Requests
 * Feature: adapt new GitHub UI better
