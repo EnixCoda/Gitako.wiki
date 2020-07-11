@@ -1,3 +1,7 @@
+### 2.1.2:
+* Fix: fetch all files of the pull request
+* Fix: redirect to files from pull request sub-pages like `checks`
+
 ### 2.1.1:
 * Feature: show pull request title if pull request pages
 * Fix: some links for files in large pull requests are not resolved properly
