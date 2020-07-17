@@ -1,3 +1,7 @@
+### 2.1.3:
+* Fix: resolve new GitHub DOM structures
+* Fix: prevent blank scroll areas when the viewport is narrow
+
 ### 2.1.2:
 * Fix: fetch all files of the pull request
 * Fix: redirect to files from pull request sub-pages like `checks`
@@ -42,7 +46,7 @@
 * Highlight for search results
 * Various optimizations for best user experience
 * Adjust layout - always centralize page content when Gitako is visible
-* Set up server for OAuth
+* Set up the server for OAuth
 * Fix: show hint when GitHub API rejects (GitHub API changed)
 * Prevent animation when mount and hide immediately
 
@@ -50,14 +54,14 @@
 * Refactor UI with primer UI components
 
 ### 1.0.1
-* Formal release with new logo
+* Formal release with a new logo
 
 ### 0.8.5 - 0.8.10
 * Fix: internal changes
 
 ### 0.8.5
 * Fix: add more space between icon and label for Native icon mode
-* Fix: filter common errors on client side
+* Fix: filter common errors on the client-side
 
 ### 0.8.4
 * Fix: align submodule item icon with others'
@@ -67,7 +71,7 @@
     |![before](https://user-images.githubusercontent.com/7480839/71468437-de206f00-2800-11ea-9f1b-3d548296d4f4.png)|![after](https://user-images.githubusercontent.com/7480839/71468503-250e6480-2801-11ea-9f97-7638026a01f1.png)|
 
 ### 0.8.3
-* Fix: prevent crash when extension context invalidates due to update
+* Fix: prevent crashing when extension context invalidates due to update
 * Fix: handle escaped or encoded branch name and repo name
 
 ### 0.8.2
@@ -88,7 +92,7 @@
 
 ### 0.7.6
 * Fix: show top progress bar
-* Fix: content of nav bar did not update after PJAX
+* Fix: the content of navbar did not update after PJAX
 
 ### 0.7.4
 * Fix: keyboard event hijacking blocked editing issues/wiki
@@ -106,7 +110,7 @@
 * Fix: search keyword was case-sensitive
 
 ### 0.6.1
-* Fix: OAuth in FireFox
+* Fix: OAuth in Firefox
 
 ### 0.6.0
 * Feat: supports Firefox! [try out](https://addons.mozilla.org/en-US/firefox/addon/gitako-github-file-tree/)
@@ -136,7 +140,7 @@
 * Refactor
 
 ### 0.5.5
-* Feature: create token with OAuth
+* Feature: create tokens with OAuth
 
 ### 0.5.4
 * Fix: fallback for ResizeObserver
@@ -148,14 +152,14 @@
 * Fix: remove size observer warnings
 
 ### 0.5.1
-* Fix: handle layout in narrow window
+* Fix: handle layout in a narrow window
 
 ### 0.5.0
 * Feature: new resize logic
 * Feature: optimize file list for gigantic repo
 
 ### 0.4.19
-* Internal: upgrade dependency to decrease file size (10kb after zip)
+* Internal: upgrade dependency to decrease file size (10kb after zipping)
 
 ### 0.4.17
 * Chore: remove unnecessary `tabs` permission
@@ -177,7 +181,7 @@
 * Fix: update rule of querying branch name
 
 ### 0.4.10
-* Fix: reveal node from search result in file explorer properly
+* Fix: reveal node from the search result in file explorer properly
 
 ### 0.4.9
 * Feat: optimize build tools and process, trace error with Sentry
@@ -197,13 +201,13 @@
 * Fix: minor fixes for bugs caused when refactoring to TypeScript
 
 ### 0.4.1
-* Feat: reveal file/folder from search result in file tree
+* Feat: reveal file/folder from search result in the file tree
 
 ### 0.4.0
 * Refactor: Gitako has reborn in TypeScript! It won't eat as many bugs 🐞 as before
 * Feat: allow clearing shortcut for toggling sidebar
 * Fix: limit GitHub header width so that Gitako icon won't hover over header content
-* Fix: few style issues in settings bar
+* Fix: few style issues in the settings bar
 
 ### 0.3.27
 * Fix: restore scroll position properly
@@ -218,7 +222,7 @@
 * ~Feat: better file search experience~
 
 ### 0.3.23
-* Fix: handle empty project
+* Fix: handle the empty projects
 
 ### 0.3.21
 * Fix: handle git tag
@@ -255,7 +259,7 @@
 * Fix: handle more cases that Gitako showed up unexpectedly
 
 ### 0.3.11
-* Fix: Gitako launched accidentally in user settings page
+* Fix: Gitako launched accidentally in the user settings page
 
 ### 0.3.10
 * Fix: title not updated after PJAX redirect (issues #16)
@@ -273,11 +277,11 @@
 * Fix: search result is not unstable anymore
 
 ### 0.3.4
-* Feat: handle projects not using 'master' as default branch
+* Feat: handle projects not using 'master' as the default branch
 
 ### 0.3.3
 * Feat: upload errors thrown in Github helper
-* Feat: show more friendly error message when bad happens
+* Feat: show a more friendly error message when bad happens
 
 ### 0.3.2
 * Feat: load file tree data more aggressively so that in most cases Gitako loads 50% faster!
@@ -289,7 +293,7 @@
 ### 0.3.0
 * Feat: non-blocking initial loading process for enormous projects like [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped), which it has over 4000 items under the `/types` dir. Smoother folder expanding feature is on the way!
 * Feat: optimize architecture and better performance
-* Feat: upload anonymous error data (error message and current page url) when and only when app crashes
+* Feat: upload anonymous error data (error message and current page URL) when and only when the app crashes
 
 ### 0.2.6
 * Feat: user can open Folder/File in new tabs (just like a normal hyperlink)
@@ -298,4 +302,4 @@
 
 
 ### 0.2.5
-* Internal: Going back from preact to React. I chose preact because when implementing the first version of Gitako, the bundle size with React was about 4 times larger than with preact. Now thanks to React team's efforts, its size has shrink a lot! Also, performance of React is better!
+* Internal: Going back from preact to React. I chose to use preact because when implementing the first version of Gitako, the bundle size with React was about 4 times larger than with preact. Now thanks to React team's efforts, its size has shrunk a lot! Also, the performance of React is better!
