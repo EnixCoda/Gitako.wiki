@@ -6,5 +6,5 @@ Gitako supports GitHub enterprise and its setup is very simple!
 
 ![image](https://user-images.githubusercontent.com/7480839/83276083-acbe2c00-a202-11ea-8a3b-1e0a9e3a68eb.png)
 
-
+---
 Above setup steps can be applied to [Gitee](https://gitee.com) as well.
