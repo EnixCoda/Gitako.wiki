@@ -1,5 +1,6 @@
 ### 2.2.0
-* Feature: new design for the buttons & draggable toggle button
+* Feature: new design
+* Feature: draggable toggle button (unavailable on Firefox)
 
 ### 2.1.3:
 * Fix: resolve new GitHub DOM structures
