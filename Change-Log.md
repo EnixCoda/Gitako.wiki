@@ -1,3 +1,7 @@
+### 2.3.0
+* Feature: toggle folders recursively if click while holding `shift` or `alt`
+* Feature: enhance settings panel layout
+
 ### 2.2.0
 * Feature: new design
 * Feature: draggable toggle button (unavailable on Firefox)
