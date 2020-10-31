@@ -1,6 +1,6 @@
 ### 2.4.0
-* Feature: Added lazy mode. Support larger repositories that exceeds GitHub tree API's size limit
-* Fix: prevent unexpected reload after redirecting
+* Feature: Added lazy mode. Support large repositories that exceeds GitHub tree API's size limit
+* Fix: prevent unexpected reload after redirecting. UX significantly improved!
 
 ### 2.3.0
 * Feature: toggle folders recursively if click while holding `shift` or `alt`
