@@ -1,23 +1,9 @@
 In projects of few specific languages (e.g. Java, Scala) folder path could be very long.
 It will be great if Gitako could hide(or compress?) those empty middle folders.
 
-For example, in Gitako project, it will display
-```
--- src
----- asserts/icons
--------- Gitako.jpg
-```
-instead of
-```
--- src
----- asserts
--------- icons
------------- Gitako.jpg
-```
+This feature was [suggested by @xuchuanyin](https://github.com/EnixCoda/Gitako/issues/7).
 
-This feature was requested by [@xuchuanyin](https://github.com/xuchuanyin) in [this issue](https://github.com/EnixCoda/Gitako/issues/7). Now it has been implemented!
-
-Take [RxJava](!https://github.com/ReactiveX/RxJava) as example. You can notice there is a big difference of how much vertical space they take for expanding to `reactivex` folder.
+Take [RxJava](!https://github.com/ReactiveX/RxJava) as example. You can notice there is a big difference of how much vertical space they take for expanding to the [`reactivex` folder](https://github.com/ReactiveX/RxJava/tree/3.x/src/jmh/java/io/reactivex/rxjava3).
 
 | disabled | enabled |
 | --- | --- |
