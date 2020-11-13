@@ -1,3 +1,14 @@
+### 2.4.2
+* Fix: resolve the missing folders data from updated Gitee API
+
+### 2.4.1
+* Fix: prevent duplicated requests for PR pages
+* Fix: avoid unnecessary logics in search to make it **100 times faster**!
+* Fix: PRs' title was not resolved properly
+* Fix: resolve URL of files in PR properly
+* Fix: remove the leading space of copied file content
+* Fix: copy files and snippets did not work
+
 ### 2.4.0
 * Feature: Added lazy mode. Support large repositories that exceeds GitHub tree API's size limit
 * Fix: prevent unexpected reload after redirecting. UX significantly improved!
