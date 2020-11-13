@@ -3,7 +3,7 @@ It will be great if Gitako could hide(or compress?) those empty middle folders.
 
 This feature was [suggested by @xuchuanyin](https://github.com/EnixCoda/Gitako/issues/7).
 
-Take [RxJava](!https://github.com/ReactiveX/RxJava) as example. You can notice there is a big difference of how much vertical space they take for expanding to the [`reactivex` folder](https://github.com/ReactiveX/RxJava/tree/3.x/src/jmh/java/io/reactivex/rxjava3).
+Take [RxJava](!https://github.com/ReactiveX/RxJava) as example. You can notice there is a big difference of how much vertical space they take for expanding to [the folder](https://github.com/ReactiveX/RxJava/tree/3.x/src/jmh/java/io/reactivex/rxjava3).
 
 | disabled | enabled |
 | --- | --- |
