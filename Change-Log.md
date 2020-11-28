@@ -1,3 +1,7 @@
+### 2.4.3
+* Fix: Chrome's go-back button was not working in some cases
+* Fix: allow open folders in new tab while holding `ctrl` on Linux
+
 ### 2.4.2
 * Fix: resolve the missing folders data from updated Gitee API
 
