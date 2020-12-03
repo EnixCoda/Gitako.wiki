@@ -1,4 +1,5 @@
 ### 2.4.3
+* Fix: compatibility between Gitako and other GitHub extensions
 * Fix: Chrome's go-back button was not working in some cases
 * Fix: allow open folders in new tab while holding `ctrl` on Linux
 
