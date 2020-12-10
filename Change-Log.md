@@ -1,3 +1,6 @@
+### 2.5.0
+* Feature: 🌓 dark mode
+
 ### 2.4.3
 * Fix: compatibility between Gitako and other GitHub extensions
 * Fix: Chrome's go-back button was not working in some cases
