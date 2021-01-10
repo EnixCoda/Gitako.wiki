@@ -1,3 +1,6 @@
+### 2.6.0
+* Feature: support [Gitea](https://gitea.com)
+
 ### 2.5.1
 * Fix: correct file tree items' color
 * Fix: prevent expanding wrong folders. Thanks to [@wayjam](https://github.com/wayjam)'s work in [#144](https://github.com/EnixCoda/Gitako/pull/114)
