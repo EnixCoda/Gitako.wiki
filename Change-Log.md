@@ -1,3 +1,6 @@
+### 2.6.1
+* Fix: resolve branch properly in the releases page
+
 ### 2.6.0
 * Feature: support [Gitea](https://gitea.com)
 
@@ -11,21 +14,21 @@
 ### 2.4.3
 * Fix: compatibility between Gitako and other GitHub extensions
 * Fix: Chrome's go-back button was not working in some cases
-* Fix: allow open folders in new tab while holding `ctrl` on Linux
+* Fix: allow open folders in new tabs while holding `ctrl` on Linux
 
 ### 2.4.2
-* Fix: resolve the missing folders data from updated Gitee API
+* Fix: resolve the missing folders data from the updated Gitee API
 
 ### 2.4.1
 * Fix: prevent duplicated requests for PR pages
-* Fix: avoid unnecessary logics in search to make it **100 times faster**!
+* Fix: avoid unnecessary logic in search to make it **100 times faster**!
 * Fix: PRs' title was not resolved properly
 * Fix: resolve URL of files in PR properly
 * Fix: remove the leading space of copied file content
 * Fix: copy files and snippets did not work
 
 ### 2.4.0
-* Feature: Added lazy mode. Support large repositories that exceeds GitHub tree API's size limit
+* Feature: Added lazy mode. Support large repositories that exceed GitHub tree API's size limit
 * Fix: prevent unexpected reload after redirecting. UX significantly improved!
 
 ### 2.3.0
@@ -329,7 +332,7 @@
 * Feat: added loading indicator when unfolding enormous directory
 
 ### 0.3.0
-* Feat: non-blocking initial loading process for enormous projects like [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped), which it has over 4000 items under the `/types` dir. Smoother folder expanding feature is on the way!
+* Feat: non-blocking initial loading process for enormous projects like [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped), which it has over 4000 items under the `/types` dir. The smoother folder expanding feature is on the way!
 * Feat: optimize architecture and better performance
 * Feat: upload anonymous error data (error message and current page URL) when and only when the app crashes
 
