@@ -1,3 +1,6 @@
+### 2.6.2
+* Fix: attach copy file button properly
+
 ### 2.6.1
 * Fix: resolve branch properly in the releases page
 
