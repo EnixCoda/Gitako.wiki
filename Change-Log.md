@@ -1,5 +1,5 @@
 ### 2.7.0
-* Feature: new path-matching search mode
+* Feature: path-matching search mode and `find in folder`
 * Deprecated: the `Shrink GitHub header`
 
 ### 2.6.2
