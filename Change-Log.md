@@ -1,3 +1,7 @@
+### 2.7.0
+* Feature: new path-matching search mode
+* Deprecated: the `Shrink GitHub header`
+
 ### 2.6.2
 * Fix: attach copy file button properly
 
