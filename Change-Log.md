@@ -1,3 +1,6 @@
+### 2.7.1
+* Fix: resolve URL of git submodules
+
 ### 2.7.0
 * Feature: path-matching search mode and `find in folder`
 * Deprecated: the `Shrink GitHub header`
