@@ -1,3 +1,6 @@
+### 2.7.2
+* Fix: copy action was blocked in code diff [#125](https://github.com/EnixCoda/Gitako/issues/125#issuecomment-792780422)
+
 ### 2.7.1
 * Fix: resolve URL of git submodules
 
