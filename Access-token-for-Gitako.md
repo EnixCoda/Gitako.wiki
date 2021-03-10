@@ -23,7 +23,7 @@ There are 2 ways to get token for Gitako
 If above steps do not work, or you had trouble in requesting access to some organizations, please try to setup manually as described below.
 
 ### Manually
-1. To create an access token, first head to https://github.com/settings/tokens , click on `Generate new token`
+1. To create an access token, first head to https://github.com/settings/tokens , (replace the host if you are using GitHub enterprise) , click on `Generate new token`
 2. Input the token name (any random string is ok), and click on `repo` checkbox:
     > ![](https://user-images.githubusercontent.com/7480839/47603025-db699480-da18-11e8-8ade-87dd7a5b7a22.png)
 3. You'll see your access token after clicking `Generate token` at bottom. Copy it immediately (otherwise you won't be able to see it anymore), paste into Gitako settings, save and reload page.
