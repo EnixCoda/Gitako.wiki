@@ -1,3 +1,9 @@
+### 2.7.4
+* Fix: apply colors even if not login
+
+### 2.7.3
+* Fix: add better support for all color modes and themes
+
 ### 2.7.2
 * Fix: copy action was blocked in code diff [#125](https://github.com/EnixCoda/Gitako/issues/125#issuecomment-792780422)
 
