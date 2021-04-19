@@ -1,3 +1,9 @@
+### 2.8.0
+* Feature: support new GitHub token format [#132](https://github.com/EnixCoda/Gitako/issues/132)
+* Feature: hide sidebar when auth failed but token is set [#128](https://github.com/EnixCoda/Gitako/issues/128)
+* Fix: remove duplicated copy file buttons [#130](https://github.com/EnixCoda/Gitako/issues/130)
+* Fix: catch more unexpected PJAX redirections [#121](https://github.com/EnixCoda/Gitako/issues/121)
+
 ### 2.7.4
 * Fix: apply colors even if not login
 
