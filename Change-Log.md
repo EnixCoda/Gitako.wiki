@@ -1,3 +1,7 @@
+### 2.8.1
+* Fix: detect branch/PR changes and refresh sidebar [#131](https://github.com/EnixCoda/Gitako/issues/131)
+* Fix: use HTTP protocol if content page is using it, for Gitea [#134](https://github.com/EnixCoda/Gitako/pull/134)
+
 ### 2.8.0
 * Feature: support new GitHub token format [#132](https://github.com/EnixCoda/Gitako/issues/132)
 * Feature: hide sidebar when auth failed but token is set [#128](https://github.com/EnixCoda/Gitako/issues/128)
