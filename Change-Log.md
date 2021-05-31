@@ -1,6 +1,7 @@
 ### 3.0.0
 * Feature: support floating over page content
 * Feature: show comment amount for PR files
+* Feature: deprecate the copy snippet button for github.com as the same feature has been provided officially
 
 ### 2.8.1
 * Fix: detect branch/PR changes and refresh sidebar [#131](https://github.com/EnixCoda/Gitako/issues/131)
