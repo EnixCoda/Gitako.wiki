@@ -1,3 +1,7 @@
+### 3.0.0
+* Feature: support floating over page content
+* Feature: show comment amount for PR files
+
 ### 2.8.1
 * Fix: detect branch/PR changes and refresh sidebar [#131](https://github.com/EnixCoda/Gitako/issues/131)
 * Fix: use HTTP protocol if content page is using it, for Gitea [#134](https://github.com/EnixCoda/Gitako/pull/134)
