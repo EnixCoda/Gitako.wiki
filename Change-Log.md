@@ -1,3 +1,7 @@
+### 3.0.1
+* Fix: OAuth failure
+* Fix: alt + arrow key shortcut was blocked after navigating via Gitako [#148](https://github.com/EnixCoda/Gitako/issues/148)
+
 ### 3.0.0
 * Feature: support floating over page content
 * Feature: show comment amount for PR files
