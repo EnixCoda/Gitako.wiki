@@ -1,3 +1,9 @@
+### 3.1.0
+* Feature: [code folding buttons](https://github.com/EnixCoda/Gitako/wiki/Code-folding)
+* Feature: VS-Code-like compact layout (Please enable it from settings manually)
+* Fix: render loading status earlier
+* Fix: align PR file comment amount text
+
 ### 3.0.1
 * Fix: OAuth failure
 * Fix: alt + arrow key shortcut was blocked after navigating via Gitako [#148](https://github.com/EnixCoda/Gitako/issues/148)
