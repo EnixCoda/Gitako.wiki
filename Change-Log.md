@@ -1,3 +1,6 @@
+### 3.1.1
+* Fix: disable copy snippet button for new users on github.com
+
 ### 3.1.0
 * Feature: [code folding buttons](https://github.com/EnixCoda/Gitako/wiki/Code-folding)
 * Feature: VS-Code-like compact layout (Please enable it from settings manually)
