@@ -1,3 +1,13 @@
+### 3.3.0
+* Feature: make branch name in sidebar clickable 
+* Fix: Folder expansion state was mistakenly restored when making a navigation [#160](https://github.com/EnixCoda/Gitako/issues/160)
+* Fix: resolve links for all files of large Pull Requests
+* Enhance: Better file tree icons support
+
+
+### 3.2.0
+* Feature: adopt new high-contrast dark theme
+
 ### 3.1.1
 * Fix: disable copy snippet button for new users on github.com
 
