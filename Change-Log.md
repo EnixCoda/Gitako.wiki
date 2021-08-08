@@ -1,3 +1,8 @@
+### 3.4.0
+* Feature: restore expanded folders when clear search input
+* Fix: copy file button was duplicated for SVG files [#167](https://github.com/EnixCoda/Gitako/issues/167)
+* Fix: in some cases keyboard navigation shortcut for backward and forward, i.e. <kbd>Alt</kbd> + <kbd>Left</kbd> and <kbd>Alt</kbd> + <kbd>Right</kbd>, was blocked on macOS
+
 ### 3.3.0
 * Feature: make branch name in sidebar clickable 
 * Fix: Folder expansion state was mistakenly restored when making a navigation [#160](https://github.com/EnixCoda/Gitako/issues/160)
