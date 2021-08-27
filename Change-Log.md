@@ -1,3 +1,6 @@
+### 3.4.1
+* Fix: cancel fold source code effect on disabling
+
 ### 3.4.0
 * Feature: restore expanded folders when clear search input
 * Fix: copy file button was duplicated for SVG files [#167](https://github.com/EnixCoda/Gitako/issues/167)
