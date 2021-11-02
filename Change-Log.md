@@ -1,3 +1,10 @@
+### 3.5.1
+* Feature: support [GitHub colorblind themes](https://github.blog/changelog/2021-09-29-colorblind-themes-beta/)
+* Feature: hide unnecessary Gitako components for print [#175](https://github.com/EnixCoda/Gitako/issues/175)
+* Enhance: greatly improved navigating experience on GitHub, special thanks to [@kidonng](https://github.com/kidonng)'s help
+* Enhance: disable copy file button for GitHub, which has been natively supported
+* Fix: prevent sidebar from shifting upwards randomly [#182](https://github.com/EnixCoda/Gitako/issues/182)
+
 ### 3.4.1
 * Fix: cancel fold source code effect on disabling
 
