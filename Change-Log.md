@@ -1,3 +1,10 @@
+### 3.6.1 🎄
+* Feature: show PR file diff stat
+* Feature: support [GitHub light high contrast theme](https://github.blog/changelog/2021-11-23-light-high-contrast-theme-beta/)
+* Enhance: support dragging Gitako sidebar icon in Firefox [#82](https://github.com/EnixCoda/Gitako/issues/82)
+* Enhance: better loading and resizing performance in large PRs [#174](https://github.com/EnixCoda/Gitako/issues/174)
+* Fix: PJAX for GitHub enterprise [#189](https://github.com/EnixCoda/Gitako/issues/189)
+
 ### 3.5.1
 * Feature: support [GitHub colorblind themes](https://github.blog/changelog/2021-09-29-colorblind-themes-beta/)
 * Feature: hide unnecessary Gitako components for print [#175](https://github.com/EnixCoda/Gitako/issues/175)
