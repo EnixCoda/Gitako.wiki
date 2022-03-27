@@ -1,3 +1,9 @@
+### 3.6.2
+* Enhance: collapse sidebar if both [the official PR File Tree](https://docs.github.com/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request) and Gitako's `Auto Expand` are enabled
+* Fix: prevent get covered by GitHub [notifications](https://github.com/notifications) header
+* Fix: prevent resetting node state when toggle search mode but search input is empty [#217](https://github.com/EnixCoda/Gitako/issues/217)
+* Fix: strict limit exec order of multiple VisibleNodesGenerator instances [#218](https://github.com/EnixCoda/Gitako/issues/218)
+
 ### 3.6.1 🎄
 * Feature: show PR file diff stat
 * Feature: support [GitHub light high contrast theme](https://github.blog/changelog/2021-11-23-light-high-contrast-theme-beta/)
