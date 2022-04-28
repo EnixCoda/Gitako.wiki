@@ -1,8 +1,17 @@
+### 3.7.0
+* Important Fix: resolved a search logic defect that could possibly exclude some matched items from search result [#224](https://github.com/EnixCoda/Gitako/issues/224)
+* Feature: support new GitHub themes - Tritanopia(previous named Colorblind), Protanopia & Deuteranopia
+* Enhance: folders with no matched items will not be expanded in search results, the results view will be more clear
+* Fix: folder expansion state will be preserved after switching search mode [#217](https://github.com/EnixCoda/Gitako/issues/217)
+* Fix: OAuth was not working in Firefox due to domain issue. New service domain is `gitako.enix.one`. [#223](https://github.com/EnixCoda/Gitako/issues/223)
+* Fix: GitHub Enterprise Admin header style issue [#220](https://github.com/EnixCoda/Gitako/issues/220)
+* Fix: sidebar icon will be kept in viewport when viewport height reduces
+
 ### 3.6.2
 * Enhance: collapse sidebar if both [the official PR File Tree](https://docs.github.com/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request) and Gitako's `Auto Expand` are enabled
 * Fix: prevent get covered by GitHub [notifications](https://github.com/notifications) header
 * Fix: prevent resetting node state when toggle search mode but search input is empty [#217](https://github.com/EnixCoda/Gitako/issues/217)
-* Fix: strict limit exec order of multiple VisibleNodesGenerator instances [#218](https://github.com/EnixCoda/Gitako/issues/218)
+* Fix: prevent showing incorrect tree data when switching pages quickly [#218](https://github.com/EnixCoda/Gitako/issues/218)
 
 ### 3.6.1 🎄
 * Feature: show PR file diff stat
