@@ -1,9 +1,12 @@
 ### 3.7.0
+* Important Fix: OAuth was not working in Firefox due to domain issue. New service domain is `gitako.enix.one`. [#223](https://github.com/EnixCoda/Gitako/issues/223) [#232](https://github.com/EnixCoda/Gitako/issues/232)
+
+    **Users may need to re-enable Gitako due to permission change.**
+
 * Important Fix: resolved a search logic defect that could possibly exclude some matched items from search result [#224](https://github.com/EnixCoda/Gitako/issues/224)
 * Feature: support new GitHub themes - Tritanopia(previous named Colorblind), Protanopia & Deuteranopia
 * Enhance: folders with no matched items will not be expanded in search results, the results view will be more clear
 * Fix: folder expansion state will be preserved after switching search mode [#217](https://github.com/EnixCoda/Gitako/issues/217)
-* Fix: OAuth was not working in Firefox due to domain issue. New service domain is `gitako.enix.one`. [#223](https://github.com/EnixCoda/Gitako/issues/223) [#232](https://github.com/EnixCoda/Gitako/issues/232)
 * Fix: GitHub Enterprise Admin header style issue [#220](https://github.com/EnixCoda/Gitako/issues/220)
 * Fix: sidebar icon will be kept in viewport when viewport height reduces
 
