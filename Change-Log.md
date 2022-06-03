@@ -1,3 +1,6 @@
+### 3.7.1
+* Fix: Gitako would crash tab when loading enormous PR file tree [#235](https://github.com/EnixCoda/Gitako/issues/235)
+
 ### 3.7.0
 * Important Fix: OAuth was not working in Firefox due to domain issue. New service domain is `gitako.enix.one`. [#223](https://github.com/EnixCoda/Gitako/issues/223) [#232](https://github.com/EnixCoda/Gitako/issues/232)
 
