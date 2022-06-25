@@ -6,6 +6,6 @@ To prevent running into that situation again, a new `Native PJAX mode` field has
 
 <img width="255" alt="image" src="https://user-images.githubusercontent.com/7480839/175646921-dc73576a-975a-47f1-bc62-cc5324bec813.png">
 
-Please uncheck `Native PJAX mode`, page would refresh and then redirecting should work properly.
+If you encounter the problem described in #239 issue, please uncheck `Native PJAX mode`, page would refresh and then redirecting should work properly.
 
 If you still encounter any problem, please draft an issue. Thanks!
