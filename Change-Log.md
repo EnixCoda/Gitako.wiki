@@ -1,3 +1,7 @@
+### 3.7.2
+* Enhance: prevent showing blank area when scrolling file list fast [#238](https://github.com/EnixCoda/Gitako/issues/238)
+* Enhance: support fallback PJAX mode [Wiki](https://github.com/EnixCoda/Gitako/wiki/Pjax-Mode)
+
 ### 3.7.1
 * Fix: Gitako would crash tab when loading enormous PR file tree [#235](https://github.com/EnixCoda/Gitako/issues/235)
 
