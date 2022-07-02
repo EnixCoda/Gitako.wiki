@@ -1,3 +1,9 @@
+### 3.7.4
+* Fix: branch name may not display correctly [#243](https://github.com/EnixCoda/Gitako/issues/243)
+
+### 3.7.3
+* Enhance: better support for navigating experience on GitHub
+
 ### 3.7.2
 * Enhance: prevent showing blank area when scrolling file list fast [#238](https://github.com/EnixCoda/Gitako/issues/238)
 * Enhance: support fallback PJAX mode [Wiki](https://github.com/EnixCoda/Gitako/wiki/Pjax-Mode)
