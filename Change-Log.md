@@ -1,3 +1,7 @@
+### 3.8.1
+* Feature: support show files in commit pages
+* Enhance: performance & various UI details
+
 ### 3.7.4
 * Fix: branch name may not display correctly [#243](https://github.com/EnixCoda/Gitako/issues/243)
 
