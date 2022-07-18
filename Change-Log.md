@@ -1,5 +1,9 @@
+### 3.8.2
+* Fix: Gitako could not detect GitHub Enterprise properly [#253](https://github.com/EnixCoda/Gitako/issues/253)
+* Fix: the show diff in text feature was missing [discussion](https://github.com/EnixCoda/Gitako/discussions/193#discussioncomment-3168176)
+
 ### 3.8.1
-* Feature: support show files in commit pages
+* Feature: support showing files in commit pages
 * Enhance: performance & various UI details
 
 ### 3.7.4
