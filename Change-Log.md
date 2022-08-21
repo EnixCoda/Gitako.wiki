@@ -1,3 +1,9 @@
+### 3.8.3
+* Fix: prevent text overflow when user's name or branch's name is too long [#257](https://github.com/EnixCoda/Gitako/issues/257)
+* Fix: handle URLs that has multiple slashes [#258](https://github.com/EnixCoda/Gitako/issues/258)
+* Fix: disable the `Auto Expand` field when sidebar is not pinned
+* Fix: prevent generating multiple instances of Gitako in Edge & Safari
+
 ### 3.8.2
 * Fix: Gitako could not detect GitHub Enterprise properly [#253](https://github.com/EnixCoda/Gitako/issues/253)
 * Fix: the show diff in text feature was missing [discussion](https://github.com/EnixCoda/Gitako/discussions/193#discussioncomment-3168176)
