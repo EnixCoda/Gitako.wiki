@@ -3,6 +3,7 @@
 * Fix: handle URLs that has multiple slashes [#258](https://github.com/EnixCoda/Gitako/issues/258)
 * Fix: disable the `Auto Expand` field when sidebar is not pinned
 * Fix: prevent generating multiple instances of Gitako in Edge & Safari
+* Fix: resolve PR files properly for GitHub Enterprise in earlier versions
 
 ### 3.8.2
 * Fix: Gitako could not detect GitHub Enterprise properly [#253](https://github.com/EnixCoda/Gitako/issues/253)
