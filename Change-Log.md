@@ -1,3 +1,8 @@
+### 3.9.0
+* Feature: shortcut for focus search input, users can configure it in the settings panel
+* Enhance: prevent settings panel content flash on open
+* Enhance: show loading indicator for OAuth
+
 ### 3.8.3
 * Fix: prevent text overflow when user's name or branch's name is too long [#257](https://github.com/EnixCoda/Gitako/issues/257)
 * Fix: handle URLs that has multiple slashes [#258](https://github.com/EnixCoda/Gitako/issues/258)
