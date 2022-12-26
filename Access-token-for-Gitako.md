@@ -1,6 +1,3 @@
-> **WARNING: OAuth for Firefox is temporarily unavailable. Please set up tokens [manually](#manually) on Firefox.** [issue details](https://github.com/EnixCoda/Gitako/issues/223)
-
-
 ## Why do you need to provide an access token?
 
 <img src="https://user-images.githubusercontent.com/7480839/63638623-504f3e80-c6bd-11e9-9988-30bbb2c282e6.png" width="560" />
