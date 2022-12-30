@@ -1,3 +1,10 @@
+### 3.10.0 🎄
+* Feature: added file tree context menu
+* Feature: added search input clear button
+* Enhance: update style on gitee.com [#264](https://github.com/EnixCoda/Gitako/issues/264)
+* Fix: unexpected collapse/expand [#267](https://github.com/EnixCoda/Gitako/issues/267) [#263](https://github.com/EnixCoda/Gitako/issues/263)
+* Fix: sidebar blink tremor [#269](https://github.com/EnixCoda/Gitako/issues/269)
+
 ### 3.9.0
 * Feature: shortcut for focus search input, users can configure it in the settings panel
 * Enhance: prevent settings panel content flash on open
