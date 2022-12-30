@@ -1,5 +1,5 @@
 ### 3.10.0 🎄
-* Feature: added file tree context menu
+* Feature: added file tree items context menu
 * Feature: added search input clear button
 * Enhance: update style on gitee.com [#264](https://github.com/EnixCoda/Gitako/issues/264)
 * Fix: unexpected collapse/expand [#267](https://github.com/EnixCoda/Gitako/issues/267) [#263](https://github.com/EnixCoda/Gitako/issues/263)
