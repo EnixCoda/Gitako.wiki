@@ -1,3 +1,6 @@
+### 3.10.1
+* Fix: prevent crash on auth errors
+
 ### 3.10.0 🎄
 * Feature: added file tree items context menu
 * Feature: added search input clear button
