@@ -1,3 +1,9 @@
+### 3.10.3
+* Fix: failed to resolve PR file links in rare cases
+
+### 3.10.2
+* Fix: auth for Gitea
+
 ### 3.10.1
 * Fix: prevent crash on auth errors
 
