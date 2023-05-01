@@ -1,7 +1,13 @@
+### 3.11.2
+* Fix: support resolving repository owner and name more precisely
+
+### 3.11.1
+* Fix: support resolving repositories of organizations
+
 ### 3.11.0
 * Feature: support [the Global Navigation feature](https://github.blog/changelog/2023-04-05-redesigned-navigation-available-in-public-beta)
 
-    Got issues? Feedback in [#290](https://github.com/EnixCoda/Gitako/issues/290)
+    Still got issues? Feedback in [#290](https://github.com/EnixCoda/Gitako/issues/290)
 
 ### 3.10.3
 * Fix: failed to resolve PR file links in rare cases
