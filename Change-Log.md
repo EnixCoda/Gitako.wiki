@@ -1,3 +1,8 @@
+### 3.11.3
+* Fix: prevent resetting after navigation [#297](https://github.com/EnixCoda/Gitako/issues/297)
+
+    Huge thanks to [@arlendp](https://github.com/arlendp)!
+
 ### 3.11.2
 * Fix: support resolving repository owner and name more precisely
 
