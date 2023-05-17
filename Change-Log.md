@@ -1,5 +1,5 @@
 ### 3.11.3
-* Fix: prevent resetting after navigation [#297](https://github.com/EnixCoda/Gitako/issues/297)
+* Fix: prevent resetting after navigation [#279](https://github.com/EnixCoda/Gitako/issues/279)
 
     Huge thanks to [@arlendp](https://github.com/arlendp)!
 
