@@ -1,5 +1,6 @@
 ### 3.11.4
 * Fix: resolve Global Navigation elements better
+* Deprecate: copy file button
 
 ### 3.11.3
 * Fix: prevent resetting after navigation [#279](https://github.com/EnixCoda/Gitako/issues/279)
