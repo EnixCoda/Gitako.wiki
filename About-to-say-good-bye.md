@@ -1,5 +1,7 @@
 Hi, thank you for using Gitako! I hope Gitako has been helpful to you in the past. However, Gitako is about to be deprecated soon.
 
+tl;dr: Gitako does not guarantee to fix its issues in future if GitHub does not provide good support for 3rd party extensions.
+
 ---
 
 At first, I created Gitako to enhance the browsing experience on GitHub, dedicated to building the fastest and most convenient GitHub file browsing plugin. I put in tremendous effort to maintain it for 6 years since 2017. I could proudly say it was the fastest and most efficient among similar free plugins. Over the past years, everything went smoothly, and I could handle occasional issues with ease. Gradually, Gitako gained popularity (~16k users at peak), and its user base steadily grew. It brought me joy to help others, and that happiness motivated me to keep maintaining it.
