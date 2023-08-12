@@ -1,5 +1,8 @@
 About to say goodbye: https://github.com/EnixCoda/Gitako/wiki/About-to-say-good-bye
 
+### 3.11.6
+* Fix: prevent crash on triggering GitHub navigations
+
 ### 3.11.5
 * Fix: prevent crash on opening GitHub popups, e.g. [#294](https://github.com/EnixCoda/Gitako/issues/294)
 
