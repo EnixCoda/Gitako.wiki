@@ -1,5 +1,8 @@
 About to say goodbye: https://github.com/EnixCoda/Gitako/wiki/About-to-say-good-bye
 
+### 3.11.7
+* Fix: updated repository info resolving strategy to adopt latest GitHub updates
+
 ### 3.11.6
 * Fix: prevent crash on triggering GitHub navigations
 
