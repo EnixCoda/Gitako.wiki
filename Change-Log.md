@@ -1,5 +1,9 @@
 About to say goodbye: https://github.com/EnixCoda/Gitako/wiki/About-to-say-good-bye
 
+### 3.12.0
+* Feature: support GitHub Enterprise 3.12+ (contributed by [@ChoJongHoon](https://github.com/ChoJongHoon))
+* Feature: add reload button to load latest file tree (next to the settings button)
+
 ### 3.11.7
 * Fix: updated repository info resolving strategy to adopt latest GitHub updates
 
