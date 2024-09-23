@@ -1,5 +1,11 @@
 About to say goodbye: https://github.com/EnixCoda/Gitako/wiki/About-to-say-good-bye
 
+### 3.13.0 (Firefox not updated)
+* Feature: support [manivest v3](https://developer.chrome.com/docs/extensions/develop/migrate/mv2-deprecation-timeline)
+* Feature: support docking sidebar to right side [#69](https://github.com/EnixCoda/Gitako/issues/69)
+* Fix: compare page layout [#301](https://github.com/EnixCoda/Gitako/issues/301)
+* Fix: warn on unsupported regex [#302](https://github.com/EnixCoda/Gitako/issues/303)
+
 ### 3.12.0
 * Feature: support GitHub Enterprise 3.12+ (contributed by [@ChoJongHoon](https://github.com/ChoJongHoon))
 * Feature: add reload button to load latest file tree (next to the settings button)
