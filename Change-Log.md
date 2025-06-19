@@ -1,5 +1,8 @@
 About to say goodbye: https://github.com/EnixCoda/Gitako/wiki/About-to-say-good-bye
 
+### 3.13.1
+* Fix: repo could not load on Gitea [#307](https://github.com/EnixCoda/Gitako/issues/307)
+
 ### 3.13.0 (Firefox not updated)
 * Feature: support [manivest v3](https://developer.chrome.com/docs/extensions/develop/migrate/mv2-deprecation-timeline)
 * Feature: support docking sidebar to right side [#69](https://github.com/EnixCoda/Gitako/issues/69)
