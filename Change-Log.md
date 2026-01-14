@@ -1,10 +1,13 @@
 About to say goodbye: https://github.com/EnixCoda/Gitako/wiki/About-to-say-good-bye
 
+### 3.15.1
+* Fix: adapt GitHub pull request new experience page data structure change
+
 ### 3.15.0
 * Feature: show pull request file review status in file tree
 
 ### 3.14.0
-* Feature: support [GitHub's new pull request experience](https://github.blog/changelog/2025-06-26-improved-pull-request-files-changed-experience-now-in-public-preview/) [#310](https://github.com/EnixCoda/Gitako/issues/310)
+* Feature: support [GitHub pull request new experience](https://github.blog/changelog/2025-06-26-improved-pull-request-files-changed-experience-now-in-public-preview/) [#310](https://github.com/EnixCoda/Gitako/issues/310)
 
 ### 3.13.1
 * Fix: repo could not load on Gitea [#307](https://github.com/EnixCoda/Gitako/issues/307)
