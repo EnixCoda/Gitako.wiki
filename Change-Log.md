@@ -1,7 +1,10 @@
 About to say goodbye: https://github.com/EnixCoda/Gitako/wiki/About-to-say-good-bye
 
+### 3.15.4
+* Fix: further fix redirect to GitHub pull request `Files changed` tab on clicking file item
+
 ### 3.15.3
-* Fix: redirect to GitHub pull request `Files changed` tab on clicking file item 
+* Fix: redirect to GitHub pull request `Files changed` tab on clicking file item
 
 ### 3.15.2
 * Fix: handle GitHub new repo homepage
