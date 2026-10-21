@@ -1,5 +1,3 @@
-About to say goodbye: https://github.com/EnixCoda/Gitako/wiki/About-to-say-good-bye
-
 ### 3.16.1
 * Refactor: internal module optimizations
 * Fix: adapt GitHub commit page change
