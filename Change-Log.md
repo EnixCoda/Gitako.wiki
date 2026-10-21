@@ -1,5 +1,9 @@
 About to say goodbye: https://github.com/EnixCoda/Gitako/wiki/About-to-say-good-bye
 
+### 3.16.1
+* Refactor: internal module optimizations
+* Fix: adapt GitHub page change
+
 ### 3.15.4
 * Fix: further fix redirect to GitHub pull request `Files changed` tab on clicking file item
 
